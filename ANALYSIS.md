@@ -1,7 +1,7 @@
 # 上游双源去广告分析与自动修复报告
 
 > 本报告由 `scripts/sync_and_build.py` 自动生成。插件上游最新日期：**2026-11-22 21:00**
-> 转换规范参考：[`Script-Hub-Org/Script-Hub`](https://github.com/Script-Hub-Org/Script-Hub)（最新提交 `863858b492` · 2026-11-20 · fix(stable): deduplicate Stash category metadata）
+> 转换规范参考：[`Script-Hub-Org/Script-Hub`](https://github.com/Script-Hub-Org/Script-Hub)（最新提交 `1bc235b313` · 2026-12-03 · fix: vercel）
 
 ## 1. 总览对比表
 
